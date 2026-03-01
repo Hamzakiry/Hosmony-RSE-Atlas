@@ -1,0 +1,84 @@
+[
+  {
+    "id": "evt-001",
+    "type": "event",
+    "name": "Conférence RSE & ESG Maroc",
+    "region": "Casablanca-Settat",
+    "city": "Casablanca",
+    "address": "Casablanca",
+    "themes": ["rse", "esg", "reporting"],
+    "sectors": ["industrie", "services"],
+    "dateStart": "2026-03-10",
+    "dateEnd": "2026-03-10",
+    "organizer": "Organisateur X",
+    "contact": "contact@example.com",
+    "url": "https://example.com",
+    "lat": 33.5731,
+    "lng": -7.5898,
+    "source": "seed",
+    "lastVerifiedAt": "2026-02-21",
+    "notes": ""
+  },
+  {
+    "id": "org-001",
+    "type": "actor",
+    "name": "Association Eau & Climat",
+    "region": "Rabat-Salé-Kénitra",
+    "city": "Rabat",
+    "address": "Rabat",
+    "themes": ["eau", "biodiversite"],
+    "sectors": ["ong_associations"],
+    "lat": 34.0209,
+    "lng": -6.8416,
+    "source": "seed",
+    "lastVerifiedAt": "2026-02-21",
+    "notes": ""
+  },
+  {
+    "id": "org-002",
+    "type": "actor",
+    "name": "Cabinet Conseil Bilan Carbone",
+    "region": "Souss-Massa",
+    "city": "Agadir",
+    "address": "Agadir",
+    "themes": ["bilan_carbone", "energie"],
+    "sectors": ["services"],
+    "lat": 30.4278,
+    "lng": -9.5981,
+    "source": "seed",
+    "lastVerifiedAt": "2026-02-21",
+    "notes": ""
+  },
+  
+  {
+    "id": "evt-agadir-carbone-2026",
+    "type": "event",
+    "name": "Forum Carbone & Transition – Agadir 2026",
+    "city": "Agadir",
+    "region": "Souss-Massa",
+    "lat": 30.4278,
+    "lng": -9.5981,
+    "themes": ["carbone", "climat", "transition"],
+    "sectors": ["industrie", "tourisme"],
+    "dateStart": "2026-03-12",
+    "url": "https://example.com/agadir-carbone-2026",
+    "organizer": "Hosmony",
+    "lastVerifiedAt": "2026-02-22"
+  },
+  {
+    "id": "act-rse-agadir",
+    "type": "actor",
+    "name": "Cabinet RSE Souss",
+    "city": "Agadir",
+    "region": "Souss-Massa",
+    "lat": 30.4278,
+    "lng": -9.5981,
+    "themes": ["rse", "carbone", "esg"],
+    "sectors": ["services", "industrie"],
+    "url": "https://example.com/cabinet-rse-souss",
+    "contact": "+212600000000",
+    "lastVerifiedAt": "2026-02-22"
+  }
+]
+
+

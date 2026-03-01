@@ -1,0 +1,15 @@
+export const HOSMONY_SECTORS = [
+  "agriculture_agro",
+  "industrie",
+  "tourisme",
+  "construction_btp",
+  "transport_logistique",
+  "energie",
+  "tech",
+  "services",
+  "finance",
+  "education",
+  "sante",
+  "public_collectivites",
+  "ong_associations",
+] as const;
